@@ -1,0 +1,8 @@
+{
+    "Dashboard": true,
+    "User": true,
+    "Designation": true,
+    "Authentication": true,
+    "Shared": true,
+    "Common": true
+}
